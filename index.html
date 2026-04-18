@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="index, follow" />
+  <title>Nocturne — Privacy Policy</title>
+  <meta name="description" content="Privacy Policy for Nocturne, the smart-home controller for Philips Hue, Sonos, and Spotify." />
+  <style>
+    :root {
+      --bg: #0A0A0F;
+      --bg-elev: #15151F;
+      --text: #F5F5F7;
+      --text-dim: #A8A8B3;
+      --text-mute: #6E6E7A;
+      --accent: #A78BFA;
+      --accent-warm: #F59E7A;
+      --border: rgba(255, 255, 255, 0.08);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      -webkit-font-smoothing: antialiased;
+      line-height: 1.6;
+    }
+    body {
+      background-image:
+        radial-gradient(ellipse 80% 50% at 50% 0%, rgba(167, 139, 250, 0.12), transparent 70%),
+        radial-gradient(ellipse 60% 40% at 50% 100%, rgba(245, 158, 122, 0.06), transparent 70%);
+      min-height: 100vh;
+    }
+    .wrap {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 80px 28px 120px;
+    }
+    header {
+      margin-bottom: 48px;
+      padding-bottom: 32px;
+      border-bottom: 1px solid var(--border);
+    }
+    .brand {
+      font-size: 14px;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--accent);
+      font-weight: 600;
+      margin-bottom: 12px;
+    }
+    h1 {
+      font-size: 40px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      margin-bottom: 12px;
+    }
+    .updated {
+      color: var(--text-mute);
+      font-size: 14px;
+    }
+    h2 {
+      font-size: 22px;
+      font-weight: 600;
+      letter-spacing: -0.01em;
+      color: var(--text);
+      margin: 48px 0 16px;
+    }
+    h3 {
+      font-size: 17px;
+      font-weight: 600;
+      color: var(--text);
+      margin: 28px 0 10px;
+    }
+    p {
+      color: var(--text-dim);
+      margin-bottom: 16px;
+      font-size: 16px;
+    }
+    strong { color: var(--text); font-weight: 600; }
+    ul {
+      list-style: none;
+      margin: 0 0 16px 0;
+      padding: 0;
+    }
+    li {
+      color: var(--text-dim);
+      padding: 6px 0 6px 24px;
+      position: relative;
+      font-size: 16px;
+    }
+    li::before {
+      content: '';
+      position: absolute;
+      left: 4px;
+      top: 16px;
+      width: 6px;
+      height: 6px;
+      border-radius: 3px;
+      background: var(--accent);
+      opacity: 0.7;
+    }
+    code {
+      font-family: "SF Mono", Menlo, Consolas, monospace;
+      background: var(--bg-elev);
+      color: var(--accent-warm);
+      padding: 2px 6px;
+      border-radius: 4px;
+      font-size: 0.88em;
+    }
+    a {
+      color: var(--accent);
+      text-decoration: none;
+      border-bottom: 1px solid rgba(167, 139, 250, 0.3);
+      transition: border-color 0.15s;
+    }
+    a:hover { border-bottom-color: var(--accent); }
+    .intro {
+      background: var(--bg-elev);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 20px 24px;
+      margin-bottom: 32px;
+    }
+    .intro p:last-child { margin-bottom: 0; }
+    footer {
+      margin-top: 80px;
+      padding-top: 32px;
+      border-top: 1px solid var(--border);
+      color: var(--text-mute);
+      font-size: 14px;
+      text-align: center;
+    }
+    @media (max-width: 520px) {
+      .wrap { padding: 56px 20px 80px; }
+      h1 { font-size: 32px; }
+      h2 { font-size: 20px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">Nocturne</div>
+      <h1>Privacy Policy</h1>
+      <div class="updated">Last updated: 18 April 2026</div>
+    </header>
+
+    <div class="intro">
+      <p>Nocturne ("the app", "we") is a personal smart-home controller for Philips Hue, Sonos, and Spotify, developed by Ashton Amory as an independent app. This policy describes what the app does and does not do with your data.</p>
+      <p><strong>In short: the app does not collect, transmit, or store your personal data on any server we control. There is no server.</strong></p>
+    </div>
+
+    <h2>Data the app handles</h2>
+
+    <h3>1. Philips Hue bridge credentials</h3>
+    <p>When you pair a Hue bridge, the bridge issues the app a local API username (and optionally a client key for entertainment). These credentials are stored exclusively on your device, in the iOS Keychain (via Apple's <code>SecureStore</code> API). They are used only to talk to your bridge over your local Wi-Fi network. They are never transmitted off your device.</p>
+
+    <h3>2. Sonos speaker addresses</h3>
+    <p>When you add a Sonos speaker, you enter its local IP address. This IP is stored on your device (in encrypted on-device storage via MMKV) and is used to send playback and volume commands to the speaker on your local network. It is never transmitted off your device.</p>
+
+    <h3>3. Spotify OAuth tokens</h3>
+    <p>When you connect Spotify, the app performs a standard OAuth 2.0 PKCE authorization flow with Spotify. The resulting access token and refresh token are stored exclusively on your device, in the iOS Keychain. They are used only to make authenticated requests to Spotify's public Web API (<code>api.spotify.com</code>) on your behalf. They are never transmitted to us or any third party.</p>
+    <p>The app requests these Spotify scopes and no others:</p>
+    <ul>
+      <li><code>user-read-private</code>, <code>user-read-email</code> — identifying your account in the UI</li>
+      <li><code>user-read-playback-state</code>, <code>user-modify-playback-state</code>, <code>user-read-currently-playing</code> — showing and controlling what's playing</li>
+      <li><code>playlist-read-private</code>, <code>playlist-read-collaborative</code>, <code>user-library-read</code> — letting you choose music for scenes</li>
+      <li><code>streaming</code> — required by Spotify for Sonos playback</li>
+    </ul>
+
+    <h3>4. Scene definitions, room names, preferences</h3>
+    <p>Everything else — your named scenes, favourites, room groupings, onboarding state — is stored locally on your device using MMKV. It never leaves your device.</p>
+
+    <h2>Data we do NOT collect</h2>
+    <ul>
+      <li>No analytics, no crash reporting, no telemetry.</li>
+      <li>No advertising or tracking identifiers. The app does not track you across apps or websites.</li>
+      <li>No user account with us — there is no "Nocturne account" to sign up for.</li>
+      <li>No personal information beyond what the integrations above require.</li>
+    </ul>
+
+    <h2>Network requests the app makes</h2>
+    <p>All requests originate from your device and go directly to:</p>
+    <ul>
+      <li>Your local Philips Hue bridge (HTTPS on LAN)</li>
+      <li>Your local Sonos speakers (HTTP on LAN — required by Sonos's SOAP API)</li>
+      <li><code>accounts.spotify.com</code> — Spotify OAuth endpoints (HTTPS)</li>
+      <li><code>api.spotify.com</code> — Spotify Web API (HTTPS)</li>
+      <li><code>discovery.meethue.com</code> — Philips's bridge-discovery service, used once during initial pairing (HTTPS)</li>
+    </ul>
+    <p>No data is routed through any server under our control.</p>
+
+    <h2>Children</h2>
+    <p>The app is not directed at children under 13 and does not knowingly collect any information from them.</p>
+
+    <h2>Your choices</h2>
+    <ul>
+      <li>Disconnect Spotify at any time in Settings — all tokens are wiped from the Keychain.</li>
+      <li>Delete the app to wipe all local data (scenes, paired bridges, speakers, tokens) instantly.</li>
+    </ul>
+
+    <h2>Changes to this policy</h2>
+    <p>If this policy ever changes, the updated version will be posted at the same URL and the "Last updated" date above will change.</p>
+
+    <h2>Contact</h2>
+    <p>For any privacy question, email <a href="mailto:sirashtonamory@gmail.com">sirashtonamory@gmail.com</a>.</p>
+
+    <footer>
+      © 2026 Ashton Amory · Nocturne is an independent app, not affiliated with Philips, Sonos, or Spotify.
+    </footer>
+  </div>
+</body>
+</html>
